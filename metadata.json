@@ -1,0 +1,6 @@
+{
+  "name": "CrowdVision AI",
+  "description": "Enterprise AI-powered real-time crowd detection, density estimation, heatmap analytics, and public-safety surveillance platform.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
